@@ -1,0 +1,75 @@
+personal:
+  name: "User Name"
+  email: "user@email.com"
+  phone: "+1-555-123-4567"
+  location: "San Francisco, CA"
+
+resume:
+  path: "./resume.pdf"
+  text: |
+    Senior Software Engineer with 5+ years experience...
+    Skills: Python, JavaScript, TypeScript, React, Node.js, AWS, Docker...
+
+job_criteria:
+  titles:
+    - "Software Engineer"
+    - "Senior Software Engineer"
+    - "Full Stack Engineer"
+    - "Frontend Engineer"
+    - "Backend Engineer"
+  exclude_titles:
+    - "Junior"
+    - "Intern"
+    - "Entry Level"
+  locations:
+    - "San Francisco"
+    - "New York"
+    - "Remote"
+  include_remote_worldwide: true
+  experience:
+    min_years: 3
+    max_years: 10
+  salary:
+    min: 150000
+    currency: "USD"
+  job_types:
+    - "full-time"
+    - "contract"
+  target_companies:
+    - "Google"
+    - "Meta"
+    - "Stripe"
+    - "Apple"
+    - "Netflix"
+  exclude_companies:
+    - "Revature"
+    - "Staffing Agency"
+  skills:
+    required:
+      - "TypeScript"
+      - "React"
+      - "Node.js"
+    preferred:
+      - "AWS"
+      - "Docker"
+      - "GraphQL"
+
+notifications:
+  email:
+    enabled: false
+    address: "user@email.com"
+    frequency: "instant"
+  telegram:
+    enabled: false
+    bot_token: ""
+    chat_id: ""
+  slack:
+    enabled: false
+    webhook_url: ""
+
+scanning:
+  interval_minutes: 30
+  sources:
+    - greenhouse
+    - lever
+    - ashby
